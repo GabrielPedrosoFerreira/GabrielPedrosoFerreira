@@ -2,7 +2,7 @@
 
 **Full Stack Software Engineer · .NET Specialist · C# · Angular · TypeScript · Azure · CQRS · DDD · AI Agents**
 
-I modernize legacy systems into clean, tested .NET and Angular applications, and I apply the same discipline to Artificial Intelligence (AI) agents. Software engineer since 2022, working with production databases since 2020. Based in São Paulo, Brazil (UTC−3), open to remote roles with international teams.
+I modernize legacy systems into clean, tested .NET and Angular applications, and I apply the same discipline to Artificial Intelligence (AI) agents. Software engineer since 2022, working with production databases since 2020. Based in São Paulo, Brazil.
 
 ## Highlights from my work
 

@@ -1,13 +1,13 @@
 # Hi, I'm Gabriel 👋
 
-**Full Stack Software Engineer · .NET Specialist · C# · Angular · TypeScript · Azure · CQRS · DDD · AI Agents**
+**Full Stack Software Engineer · .NET Specialist · C# · Angular · TypeScript · Azure · CQRS · DDD · AI Agents  · SaaS and ERP**
 
 I modernize legacy systems into clean, tested .NET and Angular applications, and I apply the same discipline to Artificial Intelligence (AI) agents. Software engineer since 2022, working with production databases since 2020. Based in São Paulo, Brazil.
 
 ## Highlights from my work
 
 - **Cut database CPU usage by 82%** (11 hours to 2 hours per day) for a retail enterprise resource planning (ERP) platform by rewriting complex SQL queries, tuning execution plans and adding targeted indexes across MySQL, Azure SQL and PostgreSQL.
-- **Moved lab report printing from a legacy Delphi desktop app to the web in ~2 months** as the sole developer (.NET, Angular): print queue, batch generation and a queue lock against duplicate printing, the first step to retiring the legacy virtual machines.
+- **Moved lab report printing from a legacy Delphi desktop app to the web SaaS in ~2 months** as the sole developer (.NET, Angular): print queue, batch generation and a queue lock against duplicate printing, the first step to retiring the legacy virtual machines.
 - **Closed a multi-tenant isolation vulnerability** in a healthcare software-as-a-service (SaaS) platform by tracing Brazil's new alphanumeric company tax ID (CNPJ) end to end across 3 repositories, Domain-Driven Design (DDD) value objects and a Redis cache key.
 - **Rebuilt a mutable-status workflow as event sourcing** in .NET 10 with Command Query Responsibility Segregation (CQRS) and an Angular RxJS pipeline, delivering a full audit trail by construction.
 - **Run every story through a 6-stage AI agent workflow**, and treat AI review output as input to an engineering decision, not as the decision.
